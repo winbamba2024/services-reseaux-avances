@@ -17,7 +17,7 @@ Pour lire un rapport, clique sur le lien de sa branche dans le tableau ci-dessou
 
 | TP | Sujet | Rapport |
 |---|---|---|
-| 1 | Compte_Rendu_TP_SSH_VNC_RDP_Ehi_Winter_L3_GLSI 
+| 1 | Compte_Rendu_TP_SSH_VNC_RDP_Ehi_Winter_L3_GLSI   https://github.com/winbamba2024/services-reseaux-avances/blob/winbamba2024-patch-1/README.md
 
 ## Auteurs
 
